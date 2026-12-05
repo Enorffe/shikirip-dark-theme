@@ -7162,4 +7162,9 @@ select { --shikirip-bg--form-control-background-color: rgba(22, 22, 22, 0) !impo
 [style*="background: #e6e6e6"] { background: var(--shikirip-background-e6e6e6, #26292b) !important; }
 body[style*="background: rgb(255, 255, 255) !important"] :not(a), .body[style*="background-color: rgb(254, 254, 254) !important"] :not(a) { background-color: var(--shikirip-neutral-background) !important; }
 [style*="background:#f9f9f9"] { background: var(--shikirip-background-f9f9f9, #1b1e1f) !important; }
-[style*="color: rgb(0,0,0) !imoprtant"][style*="--shikirip-inline-color"], [style*="color: rgb(0, 0, 0) !important"][style*="--shikirip-inline-color"] { -webkit-text-fill-color: var(--shikirip-inline-color) !important; }
+[style*="color: rgb(0,0,0) !imoprtant"][style*="--shikirip-inline-color"], [style*="color: rgb(0, 0, 0) !important"][style*="--shikirip-inline-color"] { -webkit-text-fill-color: var(--shikirip-inline-color) !important; } .b-animes-menu .menu-achievements .menu-achievement .name {
+    color: var(--shikirip-text-176093, #6cb5e8);
+}
+.b-animes-menu .menu-achievements .menu-achievement .group {
+    color: var(--shikirip-text-4e5257, #b4ada4);
+}
