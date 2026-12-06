@@ -2669,22 +2669,22 @@ html[data-color-mode="light"] { --shikirip-text--icon-color: var(--shikirip-text
   .b-broadcast_marker.off:hover::before { color: var(--shikirip-text-ffffff, #e8e6e3); background-color: var(--shikirip-background-f477ad, #810a3e); border-top-color: var(--shikirip-border-f370a9, #890b42); border-right-color: var(--shikirip-border-f370a9, #890b42); border-bottom-color: var(--shikirip-border-f370a9, #890b42); border-left-color: var(--shikirip-border-f370a9, #890b42); }
 }
 .b-broadcast_marker.off:active::before { background-color: var(--shikirip-background-f477ad, #810a3e); border-top-color: var(--shikirip-border-f370a9, #890b42); border-right-color: var(--shikirip-border-f370a9, #890b42); border-bottom-color: var(--shikirip-border-f370a9, #890b42); border-left-color: var(--shikirip-border-f370a9, #890b42); }
-.b-button { background-color: var(--shikirip-background-445566, #364452); border-width: 0px; border-style: none; border-color: currentcolor; color: var(--shikirip-text-ffffff, #e8e6e3); }
+.b-button { background-color: #232627; border-width: 0px; border-style: none; border-color: currentcolor; color: var(--shikirip-text-ffffff, #e8e6e3); }
 @media screen and (min-width: 1024px) {
-  .b-button:hover { background-color: var(--shikirip-background-1d78b7, #176092); }
+  .b-button:hover { background-color: #3a4143; }
 }
-.b-button:active { background-color: var(--shikirip-background-155785, #11466a); }
+.b-button:active { background-color: #303638; }
 .b-button[disabled], .b-button.disabled { background-color: var(--shikirip-background-7b8590, #5d6468); }
 .b-button.blue { color: var(--shikirip-text-ffffff, #e8e6e3); background-color: var(--shikirip-background-19669c, #14527d); border-top-color: var(--shikirip-border-186093, #1d72af); border-right-color: var(--shikirip-border-186093, #1d72af); border-bottom-color: var(--shikirip-border-186093, #1d72af); border-left-color: var(--shikirip-border-186093, #1d72af); }
 @media screen and (min-width: 1024px) {
-  .b-button.blue:hover { background-color: var(--shikirip-background-2b8acc, #226ea3); border-top-color: var(--shikirip-border-2984c4, #206698); border-right-color: var(--shikirip-border-2984c4, #206698); border-bottom-color: var(--shikirip-border-2984c4, #206698); border-left-color: var(--shikirip-border-2984c4, #206698); color: var(--shikirip-text-ffffff, #e8e6e3); }
+  .b-button.blue:hover { background-color: #3a4143; border-top-color: currentcolor; border-right-color: currentcolor; border-bottom-color: currentcolor; border-left-color: currentcolor; color: var(--shikirip-text-ffffff, #e8e6e3); }
 }
 .b-button.blue:active { background-color: var(--shikirip-background-155785, #11466a); border-top-color: var(--shikirip-border-2984c4, #206698); border-right-color: var(--shikirip-border-2984c4, #206698); border-bottom-color: var(--shikirip-border-2984c4, #206698); border-left-color: var(--shikirip-border-2984c4, #206698); color: var(--shikirip-text-ffffff, #e8e6e3); }
 .b-button[data-tab-switch]:not(.active) { background-color: var(--shikirip-background-778899, #53616f); }
 @media screen and (min-width: 1024px) {
-  .b-button[data-tab-switch]:not(.active):hover { background-color: var(--shikirip-background-1d78b7, #176092); }
+  .b-button[data-tab-switch]:not(.active):hover { background-color: #3a4143; }
 }
-.b-button[data-tab-switch]:not(.active):active { background-color: var(--shikirip-background-155785, #11466a); }
+.b-button[data-tab-switch]:not(.active):active { background-color: #303638; }
 .b-button[data-tab-switch][disabled]:not(.active), .b-button.disabled[data-tab-switch]:not(.active) { background-color: var(--shikirip-background-7b8590, #5d6468); }
 a.b-button { color: var(--shikirip-text-ffffff, #e8e6e3); text-decoration-color: initial; }
 @media screen and (min-width: 1024px) {
@@ -7353,7 +7353,6 @@ body[style*="background: rgb(255, 255, 255) !important"] :not(a), .body[style*="
     transition: background-color .15s ease, border-color .15s ease, color .15s ease, box-shadow .15s ease;
 }
 
-.b-button.blue:hover,
 .p-user_tools-index .b-useful_form button:hover,
 .p-user_tools-new .b-useful_form button:hover,
 .p-user_tools-edit .b-useful_form button:hover {
