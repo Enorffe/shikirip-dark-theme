@@ -248,7 +248,7 @@
   --shikirip-text-8e44ad: #a561c1;
   --shikirip-background-fff3e0: #462b00;
   --shikirip-border-ffe0b2: #7d4b00;
-  --shikirip-text-fb8c00, #ff9b1c;
+  --shikirip-text-fb8c00: #ff9b1c;
   --shikirip-border-b2dfdb: #285f5a;
   --shikirip-background-e0f2f1: #173735;
   --shikirip-text-00897b: #6cfff0;
@@ -578,7 +578,7 @@
   --shikirip-border-608eac: #3c5d73;
   --shikirip-text-4c86c8: #5b98cd;
   --shikirip-text-a1a1a1: #ada59b;
-  --shikirip-text-ff9231, #ff983c;
+  --shikirip-text-ff9231: #ff983c;
   --shikirip-background-00000014: rgba(0, 0, 0, 0.08);
   --shikirip-border-cccccc66: rgba(62, 68, 70, 0.4);
   --shikirip-background-cccccc33: rgba(53, 57, 59, 0.2);
@@ -7009,7 +7009,8 @@ header.head .notice { color: var(--shikirip-text-333333, #c8c3bc); }
 .p-user_tools-index .b-useful_search .icon, .p-user_tools-new .b-useful_search .icon, .p-user_tools-edit .b-useful_search .icon { color: var(--shikirip-text-9da2a8, #aea79c); }
 .p-user_tools-index .b-useful_search input, .p-user_tools-new .b-useful_search input, .p-user_tools-edit .b-useful_search input { border-top-color: var(--shikirip-border-e2e5e8, #373c3e); border-right-color: var(--shikirip-border-e2e5e8, #373c3e); border-bottom-color: var(--shikirip-border-e2e5e8, #373c3e); border-left-color: var(--shikirip-border-e2e5e8, #373c3e); background-image: initial; background-color: var(--shikirip-background-ffffff, #181a1b); }
 .p-user_tools-index .b-useful_search input:focus, .p-user_tools-new .b-useful_search input:focus, .p-user_tools-edit .b-useful_search input:focus { outline-color: initial; border-top-color: var(--shikirip-border-1d78b7, #1a6ca5); border-right-color: var(--shikirip-border-1d78b7, #1a6ca5); border-bottom-color: var(--shikirip-border-1d78b7, #1a6ca5); border-left-color: var(--shikirip-border-1d78b7, #1a6ca5); box-shadow: var(--shikirip-background-1d78b71f, rgba(23, 96, 146, 0.12)) 0px 0px 0px 3px; }
-.p-user_tools-index .b-useful_filter, .p-user_tools-new .b-useful_filter, .p-user_tools-edit .b-useful_filter { border-top-color: var(--shikirip-border-e2e5e8, #373c3e); border-right-color: var(--shikirip-border-e2e5e8, #373c3e); border-bottom-color: var(--shikirip-border-e2e5e8, #373c3e); border-left-color: var(--shikirip-border-e2e5e8, #373c3e); background-repeat: no-repeat; background-color: var(--shikirip-background-ffffff, #181a1b); }
+.p-user_tools-index .b-useful_filter, .p-user_tools-new .b-useful_filter, .p-user_tools-edit .b-useful_filter, .p-user_tools-index .b-useful_chip:not(.is-active), .p-user_tools-new .b-useful_chip:not(.is-active), .p-user_tools-edit .b-useful_chip:not(.is-active) { border-top-color: var(--shikirip-border-e2e5e8, #373c3e); border-right-color: var(--shikirip-border-e2e5e8, #373c3e); border-bottom-color: var(--shikirip-border-e2e5e8, #373c3e); border-left-color: var(--shikirip-border-e2e5e8, #373c3e); background-repeat: no-repeat; background-image: initial; background-color: var(--shikirip-background-ffffff, #181a1b); color: var(--shikirip-text-7b8084, #988f81); }
+.p-user_tools-index .b-useful_chip.is-active, .p-user_tools-new .b-useful_chip.is-active, .p-user_tools-edit .b-useful_chip.is-active { border-top-color: var(--shikirip-border-1d78b7, #1a6ca5); border-right-color: var(--shikirip-border-1d78b7, #1a6ca5); border-bottom-color: var(--shikirip-border-1d78b7, #1a6ca5); border-left-color: var(--shikirip-border-1d78b7, #1a6ca5); background-image: initial; background-color: var(--shikirip-background-1d78b7, #176092); color: var(--shikirip-text-ffffff, #e8e6e3); }
 .p-user_tools-index .b-useful_filter:focus, .p-user_tools-new .b-useful_filter:focus, .p-user_tools-edit .b-useful_filter:focus { outline-color: initial; border-top-color: var(--shikirip-border-1d78b7, #1a6ca5); border-right-color: var(--shikirip-border-1d78b7, #1a6ca5); border-bottom-color: var(--shikirip-border-1d78b7, #1a6ca5); border-left-color: var(--shikirip-border-1d78b7, #1a6ca5); }
 .p-user_tools-index .b-nothing_here, .p-user_tools-new .b-nothing_here, .p-user_tools-edit .b-nothing_here { color: var(--shikirip-text-9da2a8, #aea79c); }
 .p-user_tools-index .b-useful_card, .p-user_tools-new .b-useful_card, .p-user_tools-edit .b-useful_card { background-image: initial; background-color: var(--shikirip-background-ffffff, #181a1b); box-shadow: var(--shikirip-background-00000014, rgba(0, 0, 0, 0.08)) 0px 1px 3px; }
@@ -7167,4 +7168,208 @@ body[style*="background: rgb(255, 255, 255) !important"] :not(a), .body[style*="
 }
 .b-animes-menu .menu-achievements .menu-achievement .group {
     color: var(--shikirip-text-4e5257, #b4ada4);
+}
+
+/* Дополнительные стили: фильтры, кнопка онлайн-просмотра и диалог информации */
+.b-collection-filters .filter-action {
+    background-color: #232627;
+    border-color: #726a5e;
+    color: #e8e6e3;
+}
+
+.b-collection-filters .b-playable-toggle {
+    border-color: #1f6595;
+    color: #469cd8;
+}
+
+.c-info-right .watch-online .line.play-online .play-info-trigger:hover,
+.c-info-right .watch-online .line.play-online .play-info-trigger:focus-visible {
+    background-image: initial;
+    background-color: var(--shikirip-background-2b8acc, #226ea3);
+    box-shadow: rgba(34, 110, 163, 0.4) 0px 4px 14px;
+    color: var(--shikirip-text-ffffff, #e8e6e3);
+    outline-color: initial;
+}
+
+.b-account_dialog {
+    background-image: initial;
+    background-color: #181a1b;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 10px 40px;
+}
+
+.b-account_dialog.b-play_info_dialog .play-info-kicker {
+    color: #469cd8;
+}
+
+.b-account_dialog.b-play_info_dialog .play-info-heading h3 {
+    color: #b4c9da;
+}
+
+.b-account_dialog.b-play_info_dialog .play-info-description strong {
+    color: #b4c9da;
+}
+
+.b-account_dialog.b-play_info_dialog .play-info-description {
+    border-top-color: #34383b;
+    color: #c8c3bc;
+}
+
+.b-account_dialog.b-play_info_dialog .play-info-description h3 {
+    border-bottom-color: currentcolor;
+    color: #9d9488;
+}
+
+.b-account_dialog.b-play_info_dialog .play-info-note {
+    color: #c6ab7b;
+}
+
+.b-account_dialog.b-play_info_dialog .play-info-support {
+    background-image: initial;
+    background-color: #1c1e1f;
+    border-color: #1c3956;
+    color: #a8a095;
+}
+
+.b-account_dialog.b-play_info_dialog .play-info-support-icon::before {
+    background-color: currentcolor;
+}
+
+.c-info-right .watch-online .line.play-online .play-info-trigger {
+    background-color: var(--shikirip-background-ffffff, #181a1b);
+}
+
+.b-account_dialog.b-play_info_dialog .play-info-icon {
+    background-image: linear-gradient(135deg, #226ea3, #176092);
+}
+
+.b-account_dialog.b-play_info_dialog .play-info-icon::before {
+    background-color: var(--shikirip-background-e6e3e8, #e6e3e8) !important;
+}
+
+.b-account_dialog.b-play_info_dialog .dialog-buttons .btn-primary,
+.b-account_dialog.b-play_info_dialog .play-info-editor-buttons .btn-primary {
+    background-image: linear-gradient(135deg, #226ea3, #176092);
+    background-color: initial;
+    color: var(--shikirip-text-e8e6e3, #e8e6e3);
+    text-decoration-color: initial;
+}
+
+.b-link_button.dark,
+.b-form input[type="submit"],
+.block-rip-sync .btn-rip-save,
+.b-anime_status_tag.other,
+.b-anime_status_tag.misc-data,
+.b-anime_status_tag.misc-hover,
+.b-anime_status_tag.unpublished-collection,
+.b-spoiler_block > span,
+.b-spoiler_inline:not(.is-opened) {
+    background-color: #232627;
+    border-color: #726a5e;
+    color: #e8e6e3;
+    transition: background-color .15s ease, border-color .15s ease, color .15s ease, box-shadow .15s ease;
+}
+
+.b-link_button.dark:hover,
+.b-form input[type="submit"]:hover,
+.block-rip-sync .btn-rip-save:hover,
+.b-anime_status_tag.other:hover,
+.b-anime_status_tag.other[href]:hover,
+.b-anime_status_tag.misc-data:hover,
+.b-anime_status_tag.misc-data[href]:hover,
+.b-anime_status_tag.misc-hover:hover,
+.b-anime_status_tag.unpublished-collection:hover,
+.b-anime_status_tag.unpublished-collection[href]:hover,
+.b-spoiler_block > span:hover,
+.b-spoiler_inline:not(.is-opened):hover,
+.b-comments .comments-loader:hover,
+.b-comments .comments-hider:hover,
+.b-comments .comments-expander:hover {
+    background-color: #3a4143 !important;
+    background-image: none !important;
+    border-color: #8b8172 !important;
+    color: #f2f0ec !important;
+    box-shadow: inset 0 0 0 1px rgba(232, 230, 227, .08) !important;
+}
+
+.b-spoiler_block > span:hover {
+    outline: 1px solid #8b8172 !important;
+    outline-offset: -1px;
+}
+
+.b-spoiler_inline:not(.is-opened):hover,
+.b-comments .comments-loader:hover,
+.b-comments .comments-hider:hover,
+.b-comments .comments-expander:hover {
+    border-top-color: #8b8172 !important;
+    border-right-color: #8b8172 !important;
+    border-bottom-color: #8b8172 !important;
+    border-left-color: #8b8172 !important;
+}
+
+.b-collection-filters .filter-action:hover {
+    background-color: #3a4143 !important;
+    background-image: none !important;
+    border-color: #8b8172 !important;
+    color: #f2f0ec !important;
+    box-shadow: inset 0 0 0 1px rgba(232, 230, 227, .08) !important;
+}
+
+.p-user_tools-index a.misc.b-useful_new,
+.p-user_tools-new a.misc.b-useful_new,
+.p-user_tools-edit a.misc.b-useful_new {
+    background-image: none !important;
+    background-color: #232627 !important;
+    border-color: #726a5e !important;
+    color: #e8e6e3 !important;
+    transition: background-color .15s ease, border-color .15s ease, color .15s ease, box-shadow .15s ease;
+}
+
+.p-user_tools-index a.misc.b-useful_new:hover,
+.p-user_tools-new a.misc.b-useful_new:hover,
+.p-user_tools-edit a.misc.b-useful_new:hover {
+    background-image: none !important;
+    background-color: #3a4143 !important;
+    border-color: #8b8172 !important;
+    color: #f2f0ec !important;
+    box-shadow: inset 0 0 0 1px rgba(232, 230, 227, .08) !important;
+}
+
+.p-user_tools-index .b-useful_chip.is-active,
+.p-user_tools-new .b-useful_chip.is-active,
+.p-user_tools-edit .b-useful_chip.is-active {
+    background-image: none !important;
+    background-color: #3a4143 !important;
+    border-color: #8b8172 !important;
+    color: #f2f0ec !important;
+}
+
+.p-user_tools-index .b-useful_form button,
+.p-user_tools-new .b-useful_form button,
+.p-user_tools-edit .b-useful_form button {
+    background-image: none !important;
+    background-color: #232627 !important;
+    border-color: #726a5e !important;
+    color: #e8e6e3 !important;
+    transition: background-color .15s ease, border-color .15s ease, color .15s ease, box-shadow .15s ease;
+}
+
+.b-button.blue:hover,
+.p-user_tools-index .b-useful_form button:hover,
+.p-user_tools-new .b-useful_form button:hover,
+.p-user_tools-edit .b-useful_form button:hover {
+    background-image: none !important;
+    background-color: #3a4143 !important;
+    border-color: #8b8172 !important;
+    color: #f2f0ec !important;
+    box-shadow: inset 0 0 0 1px rgba(232, 230, 227, .08) !important;
+}
+
+.p-user_tools-index .b-useful_chip:hover:not(.is-active),
+.p-user_tools-new .b-useful_chip:hover:not(.is-active),
+.p-user_tools-edit .b-useful_chip:hover:not(.is-active) {
+    background-image: none !important;
+    background-color: #3a4143 !important;
+    border-color: #8b8172 !important;
+    color: #f2f0ec !important;
+    box-shadow: none !important;
 }
