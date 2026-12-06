@@ -2680,11 +2680,14 @@ html[data-color-mode="light"] { --shikirip-text--icon-color: var(--shikirip-text
   .b-button.blue:hover { background-color: #3a4143; border-top-color: currentcolor; border-right-color: currentcolor; border-bottom-color: currentcolor; border-left-color: currentcolor; color: var(--shikirip-text-ffffff, #e8e6e3); }
 }
 .b-button.blue:active { background-color: var(--shikirip-background-155785, #11466a); border-top-color: var(--shikirip-border-2984c4, #206698); border-right-color: var(--shikirip-border-2984c4, #206698); border-bottom-color: var(--shikirip-border-2984c4, #206698); border-left-color: var(--shikirip-border-2984c4, #206698); color: var(--shikirip-text-ffffff, #e8e6e3); }
-.b-button[data-tab-switch]:not(.active) { background-color: var(--shikirip-background-778899, #53616f); }
+.b-button[data-tab-switch]:not(.active) { background-color: #232627; }
+.b-button[data-tab-switch].active { background-color: #3a4143; }
 @media screen and (min-width: 1024px) {
   .b-button[data-tab-switch]:not(.active):hover { background-color: #3a4143; }
+  .b-button[data-tab-switch].active:hover { background-color: #3a4143; }
 }
 .b-button[data-tab-switch]:not(.active):active { background-color: #303638; }
+.b-button[data-tab-switch].active:active { background-color: #303638; }
 .b-button[data-tab-switch][disabled]:not(.active), .b-button.disabled[data-tab-switch]:not(.active) { background-color: var(--shikirip-background-7b8590, #5d6468); }
 a.b-button { color: var(--shikirip-text-ffffff, #e8e6e3); text-decoration-color: initial; }
 @media screen and (min-width: 1024px) {
