@@ -7492,9 +7492,6 @@ img.studio-logo[alt*="Tatsunoko"] {
     background-image: linear-gradient(135deg, #318fc9, #1d78b7) !important;
     background-color: #226ea3 !important;
     color: #ffffff !important;
-    box-shadow: 0 0 0 1px rgba(76, 169, 230, 0.35),
-                0 6px 22px rgba(34, 110, 163, 0.8),
-                0 0 28px rgba(34, 110, 163, 0.45) !important;
     filter: brightness(1.12);
   }
 }
