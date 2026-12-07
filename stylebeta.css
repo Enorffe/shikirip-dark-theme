@@ -12808,7 +12808,9 @@ body[style*="background: rgb(255, 255, 255) !important"] :not(a),
   .p-animes-show .c-info-right .watch-online .b-link_button.watch-online-play:hover,
   .p-mangas-show .c-info-right .watch-online .b-link_button.watch-online-play:hover,
   .p-ranobe-show .c-info-right .watch-online .b-link_button.watch-online-play:hover {
-    box-shadow: rgba(34, 110, 163, 0.6) 0px 6px 22px;
+    box-shadow: 0 4px 20px rgba(34, 110, 163, 0.65);
+    filter: brightness(1.12);
+    transition: filter 0.2s ease, box-shadow 0.2s ease;
   }
   .p-animes-show .c-info-right .watch-online a.kind:hover,
   .p-mangas-show .c-info-right .watch-online a.kind:hover,
