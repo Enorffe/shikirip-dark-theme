@@ -1,4 +1,3 @@
-@import url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/studios.css");
 .shikirip-progress-bar { background-image: initial; background-color: var(--shikirip-background-0076ff, #005ecc); }
 :root {
   --shikirip-neutral-background: var(--shikirip-background-ffffff, #181a1b);
@@ -7416,4 +7415,55 @@ body[style*="background: rgb(255, 255, 255) !important"] :not(a), .body[style*="
 
 .b-useful_notifications .icon {
     background-color: currentColor;
+}
+img.studio-logo[alt*="Madhouse"] {
+    content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/Madhouse.png") !important;
+}
+img.studio-logo[alt*="Wit"] {
+    content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/Wit.png") !important;
+}
+img.studio-logo[alt*="Pierrot"] {
+    content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/Pierrot.png") !important;
+}
+img.studio-logo[alt*="Shaft"] {
+    content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/Shaft.png") !important;
+}
+img.studio-logo[alt*="Tokyo Movie Shinsha"] {
+    content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/TokyoMovieShinsha.png") !important;
+}
+img.studio-logo[alt*="CoMix Wave Films"] {
+    content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/CoMixWaveFilms.png") !important;
+}
+img.studio-logo[alt*="Bones Film"] {
+    content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/BonesFilm.png") !important;
+}
+img.studio-logo[alt*="Shuka"] {
+    content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/Shuka.png") !important;
+}
+img.studio-logo[alt*="CygamesPictures"] {
+    content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/CygamesPictures.png") !important;
+}
+img.studio-logo[alt*="Doga Kobo"] {
+    content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/DogaKobo.png") !important;
+}
+img.studio-logo[alt*="TMS"] {
+    content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/TMS.png") !important;
+}
+img.studio-logo[alt*="Kafka"] {
+    content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/Kafka.png") !important;
+}
+img.studio-logo[alt*="Lerche"] {
+    content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/Lerch.png") !important;
+}
+img.studio-logo[alt*="Zero-G"] {
+    content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/Zero-G.png") !important;
+}
+img.studio-logo[alt*="Geno"] {
+    content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/Geno.png") !important;
+}
+img.studio-logo[alt*="SynergySP"] {
+    content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/SynergySP.png") !important;
+}
+img.studio-logo[alt*="Science SARU"] {
+    content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/ScienceSARU.png") !important;
 }
