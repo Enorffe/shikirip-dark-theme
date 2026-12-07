@@ -7474,8 +7474,6 @@ img.studio-logo[alt*="Tatsunoko"] {
     content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/Tatsunoko.png") !important;
 }
 
-
-/* Blue hover glow for the player controls */
 @media screen and (min-width: 1024px) {
   .p-animes-show #toggle-players:hover,
   .p-mangas-show #toggle-players:hover,
@@ -7483,10 +7481,8 @@ img.studio-logo[alt*="Tatsunoko"] {
     background-image: linear-gradient(135deg, #318fc9, #1d78b7) !important;
     background-color: #226ea3 !important;
     color: #ffffff !important;
-    box-shadow: 0 0 0 1px rgba(76, 169, 230, 0.35),
-                0 5px 18px rgba(34, 110, 163, 0.65),
-                0 0 26px rgba(34, 110, 163, 0.4) !important;
-    transition: background-image 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+    box-shadow: none !important;
+    transition: background-color 0.2s ease, filter 0.2s ease;
     filter: brightness(1.12);
   }
 
@@ -7503,10 +7499,6 @@ img.studio-logo[alt*="Tatsunoko"] {
   }
 }
 
-/* Keep keyboard focus visually consistent with mouse hover */
-.p-animes-show #toggle-players:focus-visible,
-.p-mangas-show #toggle-players:focus-visible,
-.p-ranobe-show #toggle-players:focus-visible,
 .p-animes-show .c-info-right .watch-online .b-link_button.watch-online-play:focus-visible,
 .p-mangas-show .c-info-right .watch-online .b-link_button.watch-online-play:focus-visible,
 .p-ranobe-show .c-info-right .watch-online .b-link_button.watch-online-play:focus-visible {
