@@ -5661,7 +5661,7 @@ header.head .notice { color: var(--shikirip-text-333333, #c8c3bc); }
   .p-animes-show .cc-related-authors > .c-column:first-child:last-child .b-db_entry-variant-list_item:nth-child(2), .p-mangas-show .cc-related-authors > .c-column:first-child:last-child .b-db_entry-variant-list_item:nth-child(2), .p-ranobe-show .cc-related-authors > .c-column:first-child:last-child .b-db_entry-variant-list_item:nth-child(2) { border-top-color: currentcolor; }
 }
 .p-animes-show .c-info-right .watch-online .b-link_button.watch-online-play, .p-mangas-show .c-info-right .watch-online .b-link_button.watch-online-play, .p-ranobe-show .c-info-right .watch-online .b-link_button.watch-online-play { background-image: linear-gradient(135deg, var(--shikirip-background-2b8acc, #226ea3), var(--shikirip-background-1d78b7, #176092)); background-color: initial; box-shadow: var(--shikirip-background-2b8acc73, rgba(34, 110, 163, 0.45)) 0px 4px 14px; }
-.p-animes-show .c-info-right .watch-online .b-link_button.watch-online-play::before, .p-mangas-show .c-info-right .watch-online .b-link_button.watch-online-play::before, .p-ranobe-show .c-info-right .watch-online .b-link_button.watch-online-play::before { border-top-color: transparent; border-right-color: transparent; border-bottom-color: transparent; border-left-color: #ffffff; }
+.p-animes-show .c-info-right .watch-online .b-link_button.watch-online-play::before, .p-mangas-show .c-info-right .watch-online .b-link_button.watch-online-play::before, .p-ranobe-show .c-info-right .watch-online .b-link_button.watch-online-play::before { border-top-color: transparent; border-right-color: transparent; border-bottom-color: transparent; border-left-color: var(--shikirip-border-ffffff, #303436); }
 @media screen and (min-width: 1024px) {
   .p-animes-show .c-info-right .watch-online .b-link_button.watch-online-play:hover, .p-mangas-show .c-info-right .watch-online .b-link_button.watch-online-play:hover, .p-ranobe-show .c-info-right .watch-online .b-link_button.watch-online-play:hover { box-shadow: var(--shikirip-background-2b8acc99, rgba(34, 110, 163, 0.6)) 0px 6px 22px; }
 }
@@ -7036,7 +7036,7 @@ header.head .notice { color: var(--shikirip-text-333333, #c8c3bc); }
   .p-user_tools-index .b-useful_card .vote:hover:not(:disabled), .p-user_tools-new .b-useful_card .vote:hover:not(:disabled), .p-user_tools-edit .b-useful_card .vote:hover:not(:disabled) { border-color: currentcolor; }
 }
 .p-user_tools-index .b-useful_card .action, .p-user_tools-new .b-useful_card .action, .p-user_tools-edit .b-useful_card .action { background-image: initial; background-color: var(--shikirip-background-ffffffd9, rgba(24, 26, 27, 0.85)); color: var(--shikirip-text-24292e, #cecac3); }
-
+/* Автор карточки: подсветка при наведении в цветах темы Shikirip */
 .p-user_tools-index .b-useful_card .author:hover,
 .p-user_tools-new .b-useful_card .author:hover,
 .p-user_tools-edit .b-useful_card .author:hover {
@@ -7045,7 +7045,7 @@ header.head .notice { color: var(--shikirip-text-333333, #c8c3bc); }
     color: var(--shikirip-text-1d78b7, #53a8e4);
 }
 
-
+/* Кнопка редактирования карточки при наведении — нейтральный тёмный цвет */
 .p-user_tools-index .b-useful_card .action.edit:hover,
 .p-user_tools-new .b-useful_card .action.edit:hover,
 .p-user_tools-edit .b-useful_card .action.edit:hover {
@@ -7189,7 +7189,7 @@ body[style*="background: rgb(255, 255, 255) !important"] :not(a), .body[style*="
     color: var(--shikirip-text-4e5257, #b4ada4);
 }
 
-
+/* Дополнительные стили: фильтры, кнопка онлайн-просмотра и диалог информации */
 .b-collection-filters .filter-action {
     background-color: #232627;
     border-color: #726a5e;
@@ -7472,228 +7472,4 @@ img.studio-logo[alt*="Drive"] {
 }
 img.studio-logo[alt*="Tatsunoko"] {
     content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/Tatsunoko.png") !important;
-}
-.p-animes-show .c-info-right .watch-online .b-link_button.watch-online-play:hover,
-.p-mangas-show .c-info-right .watch-online .b-link_button.watch-online-play:hover,
-.p-ranobe-show .c-info-right .watch-online .b-link_button.watch-online-play:hover {
-    background-image: linear-gradient(135deg, #3199d5, #176da8) !important;
-    box-shadow: 0 5px 18px rgba(34, 110, 163, .55) !important;
-    color: #ffffff !important;
-}
-
-
-
-.p-animes-show #toggle-players,
-.p-mangas-show #toggle-players,
-.p-ranobe-show #toggle-players {
-    background-image: none !important;
-    background-color: #226ea3 !important;
-    color: #ffffff !important;
-    border-color: #226ea3 !important;
-    transition: background-color .2s ease;
-}
-
-
-.p-animes-show #toggle-players:hover,
-.p-mangas-show #toggle-players:hover,
-.p-ranobe-show #toggle-players:hover {
-    background-image: none !important;
-    background-color: #3199d5 !important;
-    color: #ffffff !important;
-    border-color: #3199d5 !important;
-}
-
-*,
-*::before,
-*::after {
-    box-sizing: border-box;
-}
-
-html {
-    min-width: 320px;
-    scroll-behavior: smooth;
-}
-
-body {
-    min-width: 320px;
-    overflow-x: hidden;
-}
-
-.l-page,
-.l-top_menu-v2,
-.l-footer {
-    max-width: 100%;
-}
-
-.l-page,
-.l-content,
-.l-menu,
-.l-footer,
-.cc-2,
-.cc-3,
-.cc-4 {
-    min-width: 0;
-}
-
-
-img,
-video,
-iframe {
-    max-width: 100%;
-}
-
-img {
-    height: auto;
-}
-
-video,
-iframe {
-    display: block;
-}
-
-.l-content,
-.l-menu,
-.b-topic,
-.b-comment,
-.b-message,
-.b-dialog,
-.b-user,
-.b-catalog_entry {
-    overflow-wrap: anywhere;
-}
-
-
-table {
-    max-width: 100%;
-}
-
-.l-content table {
-    display: block;
-    width: 100%;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-}
-
-
-input,
-select,
-textarea,
-button {
-    max-width: 100%;
-}
-
-textarea {
-    resize: vertical;
-}
-
-input,
-select,
-textarea {
-    min-width: 0;
-}
-
-
-.b-catalog_entry,
-.b-topic,
-.b-comment,
-.b-message,
-.b-user,
-.b-anime_status_tag,
-.b-manga_status_tag {
-    min-width: 0;
-}
-
-
-a,
-button,
-input,
-select,
-textarea {
-    transition-property: color, background-color, border-color, box-shadow;
-    transition-duration: .15s;
-    transition-timing-function: ease;
-}
-
-
-@media screen and (max-width: 1023px) {
-    .l-page {
-        width: 100%;
-        max-width: 100%;
-    }
-
-    .l-content,
-    .l-menu {
-        min-width: 0;
-        max-width: 100%;
-    }
-
-    .l-content img,
-    .l-menu img {
-        max-width: 100%;
-        height: auto;
-    }
-
-    .l-content pre,
-    .l-content code {
-        max-width: 100%;
-        overflow-x: auto;
-    }
-}
-
-
-@media screen and (max-width: 767px) {
-    html,
-    body {
-        width: 100%;
-        min-width: 320px;
-    }
-
-    .l-page {
-        width: 100%;
-        margin-left: 0;
-        margin-right: 0;
-    }
-
-    .l-content,
-    .l-menu,
-    .l-footer {
-        width: 100%;
-        max-width: 100%;
-        min-width: 0;
-    }
-
-    .l-content {
-        overflow-wrap: anywhere;
-    }
-
-    .l-content img,
-    .l-menu img,
-    .b-catalog_entry img {
-        max-width: 100%;
-        height: auto;
-    }
-
-    .l-content table {
-        font-size: .9em;
-    }
-
-    input,
-    select,
-    textarea {
-        max-width: 100%;
-    }
-
-    button {
-        white-space: normal;
-    }
-}
-@media (prefers-reduced-motion: reduce) {
-    *,
-    *::before,
-    *::after {
-        scroll-behavior: auto !important;
-        animation-duration: .01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: .01ms !important;
-    }
 }
