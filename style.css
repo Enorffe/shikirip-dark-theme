@@ -1,3 +1,4 @@
+@import url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/studios.css");
 .shikirip-progress-bar { background-image: initial; background-color: var(--shikirip-background-0076ff, #005ecc); }
 :root {
   --shikirip-neutral-background: var(--shikirip-background-ffffff, #181a1b);
