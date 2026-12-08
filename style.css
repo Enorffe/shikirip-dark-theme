@@ -7012,6 +7012,7 @@ header.head .notice { color: var(--shikirip-text-333333, #c8c3bc); }
 .p-user_tools-index .b-useful_search .icon, .p-user_tools-new .b-useful_search .icon, .p-user_tools-edit .b-useful_search .icon { color: var(--shikirip-text-9da2a8, #aea79c); }
 .p-user_tools-index .b-useful_search input, .p-user_tools-new .b-useful_search input, .p-user_tools-edit .b-useful_search input { border-top-color: var(--shikirip-border-e2e5e8, #373c3e); border-right-color: var(--shikirip-border-e2e5e8, #373c3e); border-bottom-color: var(--shikirip-border-e2e5e8, #373c3e); border-left-color: var(--shikirip-border-e2e5e8, #373c3e); background-image: initial; background-color: var(--shikirip-background-ffffff, #181a1b); }
 .p-user_tools-index .b-useful_search input:focus, .p-user_tools-new .b-useful_search input:focus, .p-user_tools-edit .b-useful_search input:focus { outline-color: initial; border-top-color: var(--shikirip-border-1d78b7, #1a6ca5); border-right-color: var(--shikirip-border-1d78b7, #1a6ca5); border-bottom-color: var(--shikirip-border-1d78b7, #1a6ca5); border-left-color: var(--shikirip-border-1d78b7, #1a6ca5); box-shadow: var(--shikirip-background-1d78b71f, rgba(23, 96, 146, 0.12)) 0px 0px 0px 3px; }
+.p-user_tools-index .b-useful_chip, .p-user_tools-new .b-useful_chip, .p-user_tools-edit .b-useful_chip { border-top-color: var(--shikirip-border-e2e5e8, #373c3e); border-right-color: var(--shikirip-border-e2e5e8, #373c3e); border-bottom-color: var(--shikirip-border-e2e5e8, #373c3e); border-left-color: var(--shikirip-border-e2e5e8, #373c3e); background-image: initial; background-color: var(--shikirip-background-f5f5f5, #181a1b); color: var(--shikirip-text-24292e, #988f81); }
 .p-user_tools-index .b-useful_filter, .p-user_tools-new .b-useful_filter, .p-user_tools-edit .b-useful_filter, .p-user_tools-index .b-useful_chip:not(.is-active), .p-user_tools-new .b-useful_chip:not(.is-active), .p-user_tools-edit .b-useful_chip:not(.is-active) { border-top-color: var(--shikirip-border-e2e5e8, #373c3e); border-right-color: var(--shikirip-border-e2e5e8, #373c3e); border-bottom-color: var(--shikirip-border-e2e5e8, #373c3e); border-left-color: var(--shikirip-border-e2e5e8, #373c3e); background-repeat: no-repeat; background-image: initial; background-color: var(--shikirip-background-ffffff, #181a1b); color: var(--shikirip-text-7b8084, #988f81); }
 .p-user_tools-index .b-useful_chip.is-active, .p-user_tools-new .b-useful_chip.is-active, .p-user_tools-edit .b-useful_chip.is-active { border-top-color: var(--shikirip-border-1d78b7, #1a6ca5); border-right-color: var(--shikirip-border-1d78b7, #1a6ca5); border-bottom-color: var(--shikirip-border-1d78b7, #1a6ca5); border-left-color: var(--shikirip-border-1d78b7, #1a6ca5); background-image: initial; background-color: var(--shikirip-background-1d78b7, #176092); color: var(--shikirip-text-ffffff, #e8e6e3); }
 .p-user_tools-index .b-useful_filter:focus, .p-user_tools-new .b-useful_filter:focus, .p-user_tools-edit .b-useful_filter:focus { outline-color: initial; border-top-color: var(--shikirip-border-1d78b7, #1a6ca5); border-right-color: var(--shikirip-border-1d78b7, #1a6ca5); border-bottom-color: var(--shikirip-border-1d78b7, #1a6ca5); border-left-color: var(--shikirip-border-1d78b7, #1a6ca5); }
@@ -7035,7 +7036,11 @@ header.head .notice { color: var(--shikirip-text-333333, #c8c3bc); }
 @media screen and (min-width: 1024px) {
   .p-user_tools-index .b-useful_card .vote:hover:not(:disabled), .p-user_tools-new .b-useful_card .vote:hover:not(:disabled), .p-user_tools-edit .b-useful_card .vote:hover:not(:disabled) { border-color: currentcolor; }
 }
-.p-user_tools-index .b-useful_card .action, .p-user_tools-new .b-useful_card .action, .p-user_tools-edit .b-useful_card .action { background-image: initial; background-color: var(--shikirip-background-ffffffd9, rgba(24, 26, 27, 0.85)); color: var(--shikirip-text-24292e, #cecac3); }
+.p-user_tools-index .b-useful_card .action, .p-user_tools-new .b-useful_card .action, .p-user_tools-edit .b-useful_card .action {
+    background-image: initial;
+    background-color: var(--shikirip-background-ffffffd9, rgba(24, 26, 27, 0.85));
+    color: var(--shikirip-text-24292e, #cecac3);
+}
 /* Автор карточки: подсветка при наведении в цветах темы Shikirip */
 .p-user_tools-index .b-useful_card .author:hover,
 .p-user_tools-new .b-useful_card .author:hover,
@@ -7050,8 +7055,8 @@ header.head .notice { color: var(--shikirip-text-333333, #c8c3bc); }
 .p-user_tools-new .b-useful_card .action.edit:hover,
 .p-user_tools-edit .b-useful_card .action.edit:hover {
     background-image: initial;
-    background-color: var(--shikirip-background-f5f5f5, #1e2021);
-    color: var(--shikirip-text-24292e, #cecac3);
+    background-color: var(--shikirip-background-1d78b7, #176092);
+    color: var(--shikirip-text-ffffff, #e8e6e3);
 }
 .p-user_tools-index .b-useful_card .action.delete:hover, .p-user_tools-new .b-useful_card .action.delete:hover, .p-user_tools-edit .b-useful_card .action.delete:hover { background-image: initial; background-color: var(--shikirip-background-c32017, #9c1a12); color: var(--shikirip-text-ffffff, #e8e6e3); }
 .p-user_tools-index .b-useful_form .b-useful_errors, .p-user_tools-new .b-useful_form .b-useful_errors, .p-user_tools-edit .b-useful_form .b-useful_errors { background-image: initial; background-color: var(--shikirip-background-c3201714, rgba(156, 26, 18, 0.08)); color: var(--shikirip-text-c32017, #ea5149); }
@@ -7289,6 +7294,12 @@ body[style*="background: rgb(255, 255, 255) !important"] :not(a), .body[style*="
 }
 
 .b-link_button.dark:hover,
+.p-animes-show .c-info-right .watch-online .b-link_button.watch-online-play:hover,
+.p-mangas-show .c-info-right .watch-online .b-link_button.watch-online-play:hover,
+.p-ranobe-show .c-info-right .watch-online .b-link_button.watch-online-play:hover,
+.p-animes-show #toggle-players:hover,
+.p-mangas-show #toggle-players:hover,
+.p-ranobe-show #toggle-players:hover,
 .b-form input[type="submit"]:hover,
 .block-rip-sync .btn-rip-save:hover,
 .b-anime_status_tag.other:hover,
@@ -7308,6 +7319,27 @@ body[style*="background: rgb(255, 255, 255) !important"] :not(a), .body[style*="
     border-color: #8b8172 !important;
     color: #f2f0ec !important;
     box-shadow: inset 0 0 0 1px rgba(232, 230, 227, .08) !important;
+}
+
+/* Keep the watch-online play button blue on hover instead of inheriting the dark-button gray state. */
+.p-animes-show .c-info-right .watch-online .b-link_button.watch-online-play:hover,
+.p-mangas-show .c-info-right .watch-online .b-link_button.watch-online-play:hover,
+.p-ranobe-show .c-info-right .watch-online .b-link_button.watch-online-play:hover {
+    background-image: linear-gradient(135deg, var(--shikirip-background-2b8acc, #226ea3), var(--shikirip-background-1d78b7, #176092)) !important;
+    background-color: transparent !important;
+    border-color: var(--shikirip-border-2984c4, #206698) !important;
+    color: var(--shikirip-text-ffffff, #e8e6e3) !important;
+    box-shadow: var(--shikirip-background-2b8acc99, rgba(34, 110, 163, 0.6)) 0px 6px 22px !important;
+}
+
+/* Preserve the original blue player-toggle style on hover without adding a glow. */
+.p-animes-show #toggle-players:hover,
+.p-mangas-show #toggle-players:hover,
+.p-ranobe-show #toggle-players:hover {
+    background-image: linear-gradient(135deg, var(--shikirip-background-2b8acc, #226ea3), var(--shikirip-background-1d78b7, #176092)) !important;
+    background-color: initial !important;
+    color: var(--shikirip-text-ffffff, #e8e6e3) !important;
+    box-shadow: none !important;
 }
 
 .b-spoiler_block > span:hover {
@@ -7350,30 +7382,30 @@ body[style*="background: rgb(255, 255, 255) !important"] :not(a), .body[style*="
 .p-user_tools-index a.misc.b-useful_new,
 .p-user_tools-new a.misc.b-useful_new,
 .p-user_tools-edit a.misc.b-useful_new {
-    background-image: none !important;
-    background-color: #232627 !important;
-    border-color: #726a5e !important;
-    color: #e8e6e3 !important;
+    background-image: initial;
+    background-color: var(--shikirip-background-1d78b7, #176092);
+    color: var(--shikirip-text-ffffff, #e8e6e3);
     transition: background-color .15s ease, border-color .15s ease, color .15s ease, box-shadow .15s ease;
 }
 
 .p-user_tools-index a.misc.b-useful_new:hover,
 .p-user_tools-new a.misc.b-useful_new:hover,
 .p-user_tools-edit a.misc.b-useful_new:hover {
-    background-image: none !important;
-    background-color: #3a4143 !important;
-    border-color: #8b8172 !important;
-    color: #f2f0ec !important;
-    box-shadow: inset 0 0 0 1px rgba(232, 230, 227, .08) !important;
+    background-image: initial;
+    background-color: var(--shikirip-background-2b8acc, #226ea3);
+    color: var(--shikirip-text-ffffff, #e8e6e3);
 }
 
 .p-user_tools-index .b-useful_chip.is-active,
 .p-user_tools-new .b-useful_chip.is-active,
 .p-user_tools-edit .b-useful_chip.is-active {
-    background-image: none !important;
-    background-color: #3a4143 !important;
-    border-color: #8b8172 !important;
-    color: #f2f0ec !important;
+    border-top-color: var(--shikirip-border-1d78b7, #1a6ca5);
+    border-right-color: var(--shikirip-border-1d78b7, #1a6ca5);
+    border-bottom-color: var(--shikirip-border-1d78b7, #1a6ca5);
+    border-left-color: var(--shikirip-border-1d78b7, #1a6ca5);
+    background-image: initial;
+    background-color: var(--shikirip-background-1d78b7, #176092);
+    color: var(--shikirip-text-ffffff, #e8e6e3);
 }
 
 .p-user_tools-index .b-useful_form button,
@@ -7399,11 +7431,11 @@ body[style*="background: rgb(255, 255, 255) !important"] :not(a), .body[style*="
 .p-user_tools-index .b-useful_chip:hover:not(.is-active),
 .p-user_tools-new .b-useful_chip:hover:not(.is-active),
 .p-user_tools-edit .b-useful_chip:hover:not(.is-active) {
-    background-image: none !important;
-    background-color: #3a4143 !important;
-    border-color: #8b8172 !important;
-    color: #f2f0ec !important;
-    box-shadow: none !important;
+    border-top-color: var(--shikirip-border-1d78b7, #1a6ca5);
+    border-right-color: var(--shikirip-border-1d78b7, #1a6ca5);
+    border-bottom-color: var(--shikirip-border-1d78b7, #1a6ca5);
+    border-left-color: var(--shikirip-border-1d78b7, #1a6ca5);
+    color: var(--shikirip-text-1d78b7, #53a8e4);
 }
 
 .b-useful_notifications {
