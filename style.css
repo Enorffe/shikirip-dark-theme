@@ -7473,7 +7473,9 @@ img.studio-logo[alt*="Drive"] {
 img.studio-logo[alt*="Tatsunoko"] {
     content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/Tatsunoko.png") !important;
 }
-
+img.studio-logo[alt*="Felix Film"] {
+    content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/FelixFilm.png") !important;
+}
 @media screen and (min-width: 1024px) {
   .p-animes-show #toggle-players:hover,
   .p-mangas-show #toggle-players:hover,
