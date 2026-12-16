@@ -7700,6 +7700,21 @@ img.studio-logo[alt*="Tatsunoko"] {
 img.studio-logo[alt*="Felix Film"] {
     content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/FelixFilm.png") !important;
 }
+img.studio-logo[alt*="HEVN STAGE"] {
+    content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/HEVNSTAGE.png") !important;
+}
+img.studio-logo[alt*="Lings"] {
+    content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/Lings.png") !important;
+}
+img.studio-logo[alt*="MOTHER"] {
+    content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/MOTHER.png") !important;
+}
+img.studio-logo[alt*="Qzil.la"] {
+    content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/Qzil.la.png") !important;
+}
+img.studio-logo[alt*="Comet"] {
+    content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/Comet.png") !important;
+}
 
 .b-scores_pie .donut .center .value {
     color: var(--shikirip-text-112233, #d3cfc9) !important;
