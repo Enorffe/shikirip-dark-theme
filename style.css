@@ -7718,6 +7718,12 @@ img.studio-logo[alt*="Comet"] {
 img.studio-logo[alt*="Graphinica"] {
     content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/Graphinica.png") !important;
 }
+img.studio-logo[alt*="PINE JAM"] {
+    content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/PINEJAM.png") !important;
+}
+img.studio-logo[alt*="ENGI"] {
+    content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/ENGI.png") !important;
+}
 
 .b-scores_pie .donut .center .value {
     color: var(--shikirip-text-112233, #d3cfc9) !important;
