@@ -6417,7 +6417,6 @@ header.head .notice { color: var(--shikirip-text-333333, #c8c3bc); }
 .p-moderations-show .job time { color: var(--shikirip-text-7b8084, #988f81); }
 .p-moderations-show .b-list .b-link:hover .size { text-decoration-color: initial; }
 .p-moderations-show .b-list .size::before, .p-moderations-show .b-list .size::after { color: var(--shikirip-text-acb1b4, #b6b0a6); }
-.p-oauth { }
 .p-pages-for_right_holders .text a { text-decoration-color: initial; }
 .p-people-index header.head .notice span::after, .p-people-index header.head .notice a::after { color: var(--shikirip-text-9da2a8, #aea79c); }
 .p-profiles .profile-head .c-history .entry { border-top-color: var(--shikirip-border-dddddd, #3a3e41); }
@@ -7278,7 +7277,6 @@ header.head .notice { color: var(--shikirip-text-333333, #c8c3bc); }
 .shiki-file_uploader-drop_placeholder.hovered:not(.disallowed) { border-top-color: var(--shikirip-border-2ecc40, #21932e); border-right-color: var(--shikirip-border-2ecc40, #21932e); border-bottom-color: var(--shikirip-border-2ecc40, #21932e); border-left-color: var(--shikirip-border-2ecc40, #21932e); color: var(--shikirip-text-2ecc40, #47d557); }
 .shiki-file_uploader-upload_progress::before { color: var(--shikirip-text-112233, #d3cfc9); }
 .shiki-file_uploader-upload_progress .bar { background-color: var(--shikirip-background-2586d0, #1e6ba6); color: var(--shikirip-text-ffffff, #e8e6e3); }
-:root { --shikirip-placeholder-12: none; --shikirip-placeholder-13: none; --shikirip-placeholder-14: none; --shikirip-placeholder-15: none; --shikirip-placeholder-16: none; --shikirip-placeholder-17: none; --shikirip-placeholder-18: none; --shikirip-placeholder-19: none; }
 body { background-image: url("https://shikimori.club/assets/background/square_bg.png"); }
 @media screen and (max-width: 1023px) {
   body { background-image: none !important; background-color: initial !important; }
@@ -7417,9 +7415,7 @@ body[style*="background: rgb(255, 255, 255) !important"] :not(a), .body[style*="
     color: #469cd8;
 }
 
-.b-account_dialog.b-play_info_dialog .play-info-heading h3 {
-    color: #b4c9da;
-}
+
 
 .b-account_dialog.b-play_info_dialog .play-info-description strong {
     color: #b4c9da;
@@ -7454,21 +7450,13 @@ body[style*="background: rgb(255, 255, 255) !important"] :not(a), .body[style*="
     background-color: var(--shikirip-background-ffffff, #181a1b);
 }
 
-.b-account_dialog.b-play_info_dialog .play-info-icon {
-    background-image: linear-gradient(135deg, #226ea3, #176092);
-}
+
 
 .b-account_dialog.b-play_info_dialog .play-info-icon::before {
     background-color: var(--shikirip-background-e6e3e8, #e6e3e8) !important;
 }
 
-.b-account_dialog.b-play_info_dialog .dialog-buttons .btn-primary,
-.b-account_dialog.b-play_info_dialog .play-info-editor-buttons .btn-primary {
-    background-image: linear-gradient(135deg, #226ea3, #176092);
-    background-color: initial;
-    color: var(--shikirip-text-e8e6e3, #e8e6e3);
-    text-decoration-color: initial;
-}
+
 
 .b-link_button.dark,
 .b-form input[type="submit"],
@@ -7735,15 +7723,6 @@ img.studio-logo[alt*="feel"] {
 img.studio-logo[alt*="HAL Film Maker"] {
     content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/HALFilmMaker.png") !important;
 }
-img.studio-logo[alt*="LIDENFILMS"] {
-    content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/LIDENFILMS.png") !important;
-}
-img.studio-logo[alt*="Lapin Track"] {
-    content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/LapinTrack.png") !important;
-}
-img.studio-logo[alt*="Brain's Base"] {
-    content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/BrainsBase.png") !important;
-}
 .b-scores_pie .donut .center .value {
     color: var(--shikirip-text-112233, #d3cfc9) !important;
 }
@@ -7757,6 +7736,7 @@ img.studio-logo[alt*="Brain's Base"] {
 .b-scores_stats .b-scores_stats-active:not(:empty) .chip .reset::before {
     background-color: currentcolor;
 }
+
 
 .b-year_review .b-yr_tile {
     border: 1px solid var(--shikirip-border-e2e5e8, #373c3e);
@@ -8014,7 +7994,6 @@ img.studio-logo[alt*="Brain's Base"] {
 }
 
 
-
 .b-year_review .b-yr_share-dialog {
     background-image: none;
     background-color: var(--shikirip-background-ffffff, #181a1b);
@@ -8043,7 +8022,6 @@ img.studio-logo[alt*="Brain's Base"] {
 }
 
 
-
 .b-year_review .b-yr_share-hint {
     color: var(--shikirip-text-7b8084, #988f81);
 }
@@ -8053,4 +8031,105 @@ img.studio-logo[alt*="Brain's Base"] {
     background-image: none;
     background-color: var(--shikirip-background-f6f9fb, #1c1e1f);
     color: var(--shikirip-text-4e5257, #b4ada4);
+}
+
+/* === Play Info / Custom List / Add Tag dialogs (adapted) === */
+
+.b-account_dialog.b-play_info_dialog.b-add_tag_dialog .add-tag-hint {
+    color: var(--shikirip-text-778899, #9d9488);
+}
+
+.b-account_dialog.b-play_info_dialog .play-info-heading h3 {
+    color: var(--shikirip-text-223344, #b4c9da);
+}
+
+.b-account_dialog.b-play_info_dialog .play-info-icon {
+    background-image: linear-gradient(135deg, var(--shikirip-background-2b8acc, #226ea3), var(--shikirip-background-1d78b7, #176092));
+    background-color: initial;
+    box-shadow: var(--shikirip-background-2b8acc59, rgba(34, 110, 163, 0.35)) 0px 4px 12px;
+    color: var(--shikirip-text-ffffff, #e8e6e3);
+}
+
+.b-account_dialog.b-play_info_dialog.b-custom_list_dialog .field-label {
+    color: var(--shikirip-text-778899, #9d9488);
+}
+
+.b-account_dialog.b-play_info_dialog.b-custom_list_dialog input[type="text"] {
+    background-image: initial;
+    background-color: var(--shikirip-background-fafafa, #1b1d1e);
+    border-top-color: var(--shikirip-border-dddddd, #3a3e41);
+    border-right-color: var(--shikirip-border-dddddd, #3a3e41);
+    border-bottom-color: var(--shikirip-border-dddddd, #3a3e41);
+    border-left-color: var(--shikirip-border-dddddd, #3a3e41);
+}
+.b-account_dialog.b-play_info_dialog.b-custom_list_dialog input[type="text"]:focus {
+    background-image: initial;
+    background-color: var(--shikirip-background-ffffff, #181a1b);
+    border-top-color: var(--shikirip-border-2b8acc, #1f6595);
+    border-right-color: var(--shikirip-border-2b8acc, #1f6595);
+    border-bottom-color: var(--shikirip-border-2b8acc, #1f6595);
+    border-left-color: var(--shikirip-border-2b8acc, #1f6595);
+    outline-color: initial;
+}
+
+.b-account_dialog.b-play_info_dialog.b-custom_list_dialog .kind-switch {
+    background-image: initial;
+    background-color: var(--shikirip-background-f2f4f7, #1e2022);
+}
+
+.b-account_dialog.b-play_info_dialog.b-custom_list_dialog .kind-option span {
+    color: var(--shikirip-text-556677, #a8a095);
+}
+
+.b-account_dialog.b-play_info_dialog.b-custom_list_dialog .kind-option input:checked + span {
+    background-image: initial;
+    background-color: var(--shikirip-background-ffffff, #181a1b);
+    box-shadow: var(--shikirip-background-0000001f, rgba(0, 0, 0, 0.12)) 0px 1px 4px;
+    color: var(--shikirip-text-2b8acc, #469cd8);
+}
+
+.b-account_dialog.b-play_info_dialog.b-custom_list_dialog .custom_list-color_input {
+    background-image: initial;
+    background-color: var(--shikirip-background-ffffff, #181a1b);
+    border-top-color: var(--shikirip-border-dddddd, #3a3e41);
+    border-right-color: var(--shikirip-border-dddddd, #3a3e41);
+    border-bottom-color: var(--shikirip-border-dddddd, #3a3e41);
+    border-left-color: var(--shikirip-border-dddddd, #3a3e41);
+}
+
+.b-account_dialog.b-play_info_dialog.b-custom_list_dialog .kind-hint {
+    color: var(--shikirip-text-667788, #9d9488);
+}
+
+.b-account_dialog.b-play_info_dialog .dialog-buttons .btn-primary,
+.b-account_dialog.b-play_info_dialog .play-info-editor-buttons .btn-primary {
+    background-image: linear-gradient(135deg, var(--shikirip-background-2b8acc, #226ea3), var(--shikirip-background-1d78b7, #176092));
+    background-color: initial;
+    color: var(--shikirip-text-ffffff, #e8e6e3);
+    text-decoration-color: initial;
+}
+
+.b-account_dialog .btn-secondary {
+    background-image: initial;
+    background-color: var(--shikirip-background-f2f2f2, #1f2223);
+    border-top-color: var(--shikirip-border-dddddd, #3a3e41);
+    border-right-color: var(--shikirip-border-dddddd, #3a3e41);
+    border-bottom-color: var(--shikirip-border-dddddd, #3a3e41);
+    border-left-color: var(--shikirip-border-dddddd, #3a3e41);
+    color: var(--shikirip-text-555555, #b2aca2);
+}
+
+.b-account_dialog.b-play_info_dialog .dialog-buttons .btn-primary:hover,
+.b-account_dialog.b-play_info_dialog .play-info-editor-buttons .btn-primary:hover {
+    background-image: linear-gradient(135deg, var(--shikirip-background-2b8acc, #226ea3), var(--shikirip-background-155785, #11466a));
+    background-color: initial;
+}
+
+.b-account_dialog .btn-secondary:hover {
+    background-image: initial;
+    background-color: var(--shikirip-background-e6e6e6, #26292b);
+}
+
+.b-account_dialog.b-play_info_dialog.b-custom_list_dialog .kind-option span:hover {
+    color: var(--shikirip-text-223344, #b4c9da);
 }
