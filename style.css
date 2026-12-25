@@ -7735,6 +7735,15 @@ img.studio-logo[alt*="feel"] {
 img.studio-logo[alt*="HAL Film Maker"] {
     content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/HALFilmMaker.png") !important;
 }
+img.studio-logo[alt*="LIDENFILMS"] {
+    content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/LIDENFILMS.png") !important;
+}
+img.studio-logo[alt*="Lapin Track"] {
+    content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/LapinTrack.png") !important;
+}
+img.studio-logo[alt*="Brain's Base"] {
+    content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/BrainsBase.png") !important;
+}
 .b-scores_pie .donut .center .value {
     color: var(--shikirip-text-112233, #d3cfc9) !important;
 }
@@ -7748,13 +7757,6 @@ img.studio-logo[alt*="HAL Film Maker"] {
 .b-scores_stats .b-scores_stats-active:not(:empty) .chip .reset::before {
     background-color: currentcolor;
 }
-
-
-
-
-
-
-
 
 .b-year_review .b-yr_tile {
     border: 1px solid var(--shikirip-border-e2e5e8, #373c3e);
