@@ -7465,6 +7465,7 @@ body[style*="background: rgb(255, 255, 255) !important"] :not(a), .body[style*="
 .b-anime_status_tag.misc-data,
 .b-anime_status_tag.misc-hover,
 .b-anime_status_tag.unpublished-collection,
+.b-anime_status_tag.collection-tag,
 .b-spoiler_block > span,
 .b-spoiler_inline:not(.is-opened) {
     background-color: #232627;
@@ -7489,6 +7490,8 @@ body[style*="background: rgb(255, 255, 255) !important"] :not(a), .body[style*="
 .b-anime_status_tag.misc-hover:hover,
 .b-anime_status_tag.unpublished-collection:hover,
 .b-anime_status_tag.unpublished-collection[href]:hover,
+.b-anime_status_tag.collection-tag:hover,
+.b-anime_status_tag.collection-tag[href]:hover,
 .b-spoiler_block > span:hover,
 .b-spoiler_inline:not(.is-opened):hover,
 .b-comments .comments-loader:hover,
@@ -7729,6 +7732,18 @@ img.studio-logo[alt*="Lapin Track"] {
 }
 img.studio-logo[alt*="Brain's Base"] {
     content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/BrainsBase.png") !important;
+}
+img.studio-logo[alt*="LICO"] {
+    content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/LICO.png") !important;
+}
+img.studio-logo[alt*="Haoliners"] {
+    content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/Haoliners.png") !important;
+}
+img.studio-logo[alt*="AtoriE"] {
+    content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/AtoriE.png") !important;
+}
+img.studio-logo[alt*="Electric Circus"] {
+    content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/ElectricCircus.png") !important;
 }
 .b-scores_pie .donut .center .value {
     color: var(--shikirip-text-112233, #d3cfc9) !important;
@@ -8138,3 +8153,4 @@ img.studio-logo[alt*="Brain's Base"] {
 .b-account_dialog.b-play_info_dialog.b-custom_list_dialog .kind-option span:hover {
     color: var(--shikirip-text-223344, #b4c9da);
 }
+
