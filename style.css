@@ -7745,6 +7745,12 @@ img.studio-logo[alt*="AtoriE"] {
 img.studio-logo[alt*="Electric Circus"] {
     content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/ElectricCircus.png") !important;
 }
+img.studio-logo[alt*="Colorido"] {
+    content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/Colorido.png") !important;
+}
+img.studio-logo[alt*="Toei"] {
+    content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/Toei.png") !important;
+}
 .b-scores_pie .donut .center .value {
     color: var(--shikirip-text-112233, #d3cfc9) !important;
 }
@@ -8153,4 +8159,19 @@ img.studio-logo[alt*="Electric Circus"] {
 .b-account_dialog.b-play_info_dialog.b-custom_list_dialog .kind-option span:hover {
     color: var(--shikirip-text-223344, #b4c9da);
 }
-
+/*Wikipedia */
+.b-external_link.wikipedia .linkeable:before,
+.b-external_link.wikipedia .none:before,
+.b-external_link.wikipedia a:before,
+.b-external_link.wikipedia span:before {
+    background: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/wiki.png") no-repeat !important;
+    background-size: 19px 19px !important;
+}
+/*Official Site */
+.b-external_link.official_site .linkeable:before,
+.b-external_link.official_site .none:before,
+.b-external_link.official_site a:before,
+.b-external_link.official_site span:before {
+    background: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/official_site.png") no-repeat !important;
+    background-size: 19px 19px !important;
+}
