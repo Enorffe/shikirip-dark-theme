@@ -7751,6 +7751,9 @@ img.studio-logo[alt*="Colorido"] {
 img.studio-logo[alt*="Toei"] {
     content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/Toei.png") !important;
 }
+img.studio-logo[alt*="HORNETS"] {
+    content: url("https://raw.githubusercontent.com/Enorffe/shikirip-dark-theme/main/screenshots/assets/HORNETS.png") !important;
+}
 .b-scores_pie .donut .center .value {
     color: var(--shikirip-text-112233, #d3cfc9) !important;
 }
